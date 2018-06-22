@@ -1,5 +1,6 @@
 
 _Bệnh giang mai là bệnh lây truyền qua đường tình dục ( STD ) do vi khuẩn Treponema pallidum gây ra . Nó thường được gọi là "kẻ bắt chước vĩ đại", bởi vì rất nhiều dấu hiệu và triệu chứng của bệnh giang mai không thể phân biệt được với những bệnh khác._
+![](https://media.licdn.com/media/gcrc/dms/image/C5112AQHJ2g06-qXryA/article-cover_image-shrink_720_1280/0?e=2128896000&v=beta&t=0gUAvN33UeuoQRfjjb0CkpiSFQ7i3zV7Sy7Fw3HofJ4)
 
 ### Bệnh giang mai lây lan như thế nào?
 
@@ -46,6 +47,7 @@ Những người được điều trị giang mai phải tránh tiếp xúc tìn
 ### Bệnh giang mai tái phát
 
 Bị giang mai một lần không bảo vệ một người khỏi mắc bệnh. Sau khi điều trị thành công, mọi người vẫn có thể dễ bị nhiễm trùng lại. Chỉ các xét nghiệm trong phòng thí nghiệm mới có thể xác nhận liệu có ai đó mắc bệnh giang mai hay không. Vì loét giang mai có thể được giấu trong âm đạo , trực tràng hoặc miệng , có thể không rõ ràng là bạn tình có bệnh giang mai. Nói chuyện với nhà cung cấp dịch vụ chăm sóc sức khỏe của bạn sẽ giúp bạn xác định xem bạn có cần phải được tái kiểm tra giang mai sau khi bạn đã được điều trị hay không.
+![](https://media.licdn.com/dms/image/C5112AQEE9AK4Wq7_Cg/article-inline_image-shrink_1500_2232/0?e=2128896000&v=beta&t=yWMd2YcNHR97yIK13RhEfpQ924muWO8mToT8snARhMQ)
 
 ### Phòng chống giang mai
 
